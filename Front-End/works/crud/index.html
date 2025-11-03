@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>User Table</h1>
+  <button id="addUserBtn">Add User</button>
+
+  <table id="userTable" border="1">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>First Name</th>
+        <th>Last Name</th>
+        <th>Email</th>
+        <th>Age</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <!-- POPUP -->
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <button class="close-btn" onclick="closePopup()">×</button>
+      <h2 id="popupTitle">Add User</h2>
+
+      <label>First Name</label>
+      <input type="text" id="firstName" placeholder="Enter first name">
+      <span class="error" id="errFirst">First name is required</span>
+
+      <label>Last Name</label>
+      <input type="text" id="lastName" placeholder="Enter last name">
+      <span class="error" id="errLast">Last name is required</span>
+
+      <label>Email</label>
+      <input type="email" id="email" placeholder="Enter email">
+      <span class="error" id="errEmail">Valid email is required</span>
+
+      <label>Age</label>
+      <input type="number" id="age" placeholder="Enter age">
+      <span class="error" id="errAge">Age is required</span>
+
+      <div class="popup-buttons">
+        <button id="saveBtn">Save</button>
+        <button id="cancelBtn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

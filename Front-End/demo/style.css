@@ -1,0 +1,167 @@
+#addUser
+{
+    display: flex;
+    flex-direction: row-reverse;
+    padding: 20px;
+}
+#addButton
+{
+    border: none;
+    background-color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+#close-btn{
+    font-size:25px;
+    border: none;   
+    background-color:white;
+    cursor: pointer;
+    margin-left: 290px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+#popUp {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 4;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+#popupBody{
+  background: white;
+  padding: 25px 30px;
+  border-radius: 10px;
+  width: 320px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  animation: scaleUp 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: absolute;
+}
+
+
+
+
+#popupBody h2 {
+  margin-bottom: 10px;
+  text-align: center;
+  color: #333;
+}
+
+#popupBody label {
+  font-weight: 600;
+  color: #444;
+}
+
+
+#popupBody input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+#popupBody .close-btn{
+    width: 20px;
+    
+}
+
+#popupBody input:focus {
+  border-color: #007bff;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  display: none;
+}
+
+.popup-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.popup-buttons button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+}
+
+#saveBtn { background-color: #28a745;width: 100%; }
+#saveBtn:hover { background-color: #218838; }
+
+#cancelBtn { background-color: #dc3545; }
+#cancelBtn:hover { background-color: #c82333; }
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleUp {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Delete popup */
+#deletePopup {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 5;
+}
+
+#deletePopupBody {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  animation: scaleUp 0.3s ease-in-out;
+}
+
+#deletePopupBody h3 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+#confirmDeleteBtn {
+  background-color: #dc3545;
+}
+
+#confirmDeleteBtn:hover {
+  background-color: #c82333;
+}
+
+#cancelDeleteBtn {
+  background-color: #6c757d;
+}
+
+#cancelDeleteBtn:hover {
+  background-color: #5a6268;
+}

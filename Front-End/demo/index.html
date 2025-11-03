@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Table</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <h1>User Table</h1>
+  <div id="tableHead">
+    <div id="addUser">
+      <button id="addButton">Add User</button>
+    </div>
+
+    <div id="tableBody">
+      <table id="table">
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Age</th>
+          <th>Action</th>
+        </tr>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- popup Window -->
+  <div id="popUp">
+    <div id="popupBody">
+      <button id="close-btn">x</button>
+      <h2 id="popupTitle">Add User</h2>
+
+      <label>Name</label>
+      <input type="text" id="firstName" placeholder="Enter name">
+      <span class="error" id="errFirst">First name is required</span>
+
+      <label>Email</label>
+      <input type="email" id="email" placeholder="Enter email">
+      <span class="error" id="errEmail">Valid email is required</span>
+
+      <label>Age</label>
+      <input type="number" id="age" placeholder="Enter age">
+      <span class="error" id="errAge">Age is required</span>
+
+      <div class="popup-buttons">
+        <button id="saveBtn">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="deletePopup">
+  <div id="deletePopupBody">
+    <h3>Are you sure you want to delete this user?</h3>
+    <div class="popup-buttons">
+      <button id="confirmDeleteBtn">Confirm</button>
+      <button id="cancelDeleteBtn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+
+  <script src="./script.js"></script>
+</body>
+</html>
